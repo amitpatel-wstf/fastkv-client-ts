@@ -1,0 +1,6 @@
+src/
+tsconfig.json
+tsconfig.esm.json
+.gitignore
+node_modules/
+.DS_Store
