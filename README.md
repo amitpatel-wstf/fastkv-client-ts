@@ -1,6 +1,6 @@
 # fastkv-client
 
-A lightweight, zero-dependency, ultra-fast TypeScript/Node.js client for the [FastKV](https://github.com/amitpatel-wstf/fastkv) in-memory key-value TCP server.
+A lightweight, zero-dependency, ultra-fast TypeScript/Node.js client for the [FastKV](https://github.com/amitpatel-wstf/fastkv-client-ts.git) in-memory key-value TCP server.
 
 ## Features
 
